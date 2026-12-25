@@ -1,0 +1,95 @@
+{'a': 120, 'b': 600, 'c': 86} eval episodes per condition
+tier a done 97s
+tier b done 570s
+tier c done 694s
+finetune tier b done 836s
+finetune tier c done 1029s
+
+tier            condition       succ     n   Wilson 95%
+seen_goals      no_prompt      0.625   120   [0.536, 0.706]
+seen_goals      demo           0.867   120   [0.794, 0.916]
+seen_goals      wrong_demo     0.417    60   [0.301, 0.543]
+heldout_goals   no_prompt      0.440   600   [0.401, 0.480]
+heldout_goals   demo           0.828   600   [0.796, 0.856]
+heldout_goals   wrong_demo     0.532   600   [0.492, 0.571]
+heldout_goals   finetune10     0.400    60   [0.286, 0.526]
+heldout_envs    no_prompt      0.012    86   [0.002, 0.063]
+heldout_envs    demo           0.012    86   [0.002, 0.063]
+heldout_envs    wrong_demo     0.013    80   [0.002, 0.067]
+heldout_envs    finetune10     0.067    60   [0.026, 0.159]
+
+per-environment, tier a (seen_goals): successes/episodes
+env                              no_prompt        demo  wrong_demo
+assembly-v3                            0/2         0/2           -
+basketball-v3                          3/4         4/4         1/4
+button-press-topdown-v3                2/2         2/2           -
+button-press-topdown-wall-v3           2/2         2/2           -
+button-press-v3                        2/2         2/2           -
+button-press-wall-v3                   2/2         2/2           -
+coffee-button-v3                       2/2         2/2           -
+coffee-pull-v3                         2/4         4/4         2/4
+coffee-push-v3                         4/4         4/4         4/4
+dial-turn-v3                           2/2         2/2           -
+disassemble-v3                         1/2         1/2           -
+door-close-v3                          2/2         2/2           -
+door-open-v3                           2/2         2/2           -
+drawer-close-v3                        2/2         2/2           -
+drawer-open-v3                         2/2         2/2           -
+faucet-close-v3                        1/2         2/2           -
+faucet-open-v3                         2/2         2/2           -
+hammer-v3                              2/2         2/2           -
+handle-press-side-v3                   2/2         2/2           -
+handle-press-v3                        2/2         2/2           -
+handle-pull-side-v3                    2/2         2/2           -
+handle-pull-v3                         2/2         2/2           -
+lever-pull-v3                          2/2         2/2           -
+peg-insert-side-v3                     0/4         3/4         2/4
+peg-unplug-side-v3                     2/2         2/2           -
+pick-out-of-hole-v3                    0/2         0/2           -
+pick-place-v3                          3/4         4/4         0/4
+pick-place-wall-v3                     1/4         2/4         0/4
+plate-slide-back-side-v3               2/2         2/2           -
+plate-slide-back-v3                    2/2         2/2           -
+plate-slide-side-v3                    0/2         2/2           -
+plate-slide-v3                         0/2         0/2           -
+push-back-v3                           3/4         3/4         1/4
+push-v3                                0/4         4/4         1/4
+push-wall-v3                           1/4         4/4         2/4
+reach-v3                               1/4         3/4         0/4
+reach-wall-v3                          0/4         4/4         2/4
+shelf-place-v3                         2/4         3/4         1/4
+soccer-v3                              0/4         1/4         1/4
+stick-pull-v3                          0/2         2/2           -
+stick-push-v3                          4/4         4/4         4/4
+sweep-into-v3                          2/2         2/2           -
+sweep-v3                               3/4         4/4         4/4
+window-close-v3                        2/2         2/2           -
+window-open-v3                         2/2         2/2           -
+
+per-environment, tier b (heldout_goals): successes/episodes
+env                              no_prompt        demo  wrong_demo  finetune10
+basketball-v3                        25/40       39/40       29/40         2/4
+coffee-pull-v3                       29/40       36/40       24/40         0/4
+coffee-push-v3                       40/40       40/40       34/40         0/4
+peg-insert-side-v3                    5/40       19/40        5/40         2/4
+pick-place-v3                         9/40       39/40       10/40         3/4
+pick-place-wall-v3                    1/40       19/40       14/40         0/4
+push-back-v3                         23/40       30/40       19/40         1/4
+push-v3                              18/40       39/40       23/40         2/4
+push-wall-v3                          1/40       37/40       34/40         1/4
+reach-v3                              4/40       34/40        6/40         2/4
+reach-wall-v3                         3/40       38/40       11/40         4/4
+shelf-place-v3                       23/40       35/40       22/40         3/4
+soccer-v3                             6/40       16/40       11/40         0/4
+stick-push-v3                        40/40       40/40       40/40         2/4
+sweep-v3                             37/40       36/40       37/40         2/4
+
+per-environment, tier c (heldout_envs): successes/episodes
+env                              no_prompt        demo  wrong_demo  finetune10
+bin-picking-v3                         0/2         0/2           -         0/2
+box-close-v3                          1/40        0/40        1/40        0/40
+door-lock-v3                           0/2         0/2           -         2/2
+door-unlock-v3                         0/2         1/2           -         2/2
+hand-insert-v3                        0/40        0/40        0/40        0/14
+
+total eval time 1029s, rollouts 2472

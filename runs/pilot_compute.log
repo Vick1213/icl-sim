@@ -1,0 +1,24 @@
+{
+ "device": "mps",
+ "n": 100,
+ "specs": "first n of build_eval_set(tier b, 5 goals, 2 starts)",
+ "full_demo_in_context": {
+  "rollouts": 100,
+  "successes": 94,
+  "control_steps": 8046,
+  "mean_context_tokens_per_step": 264.087496892866,
+  "mean_model_ms_per_step": 1.5394297771294387,
+  "mean_encode_ms_per_episode": null,
+  "mean_encode_tokens_per_episode": null
+ },
+ "vector": {
+  "rollouts": 100,
+  "successes": 35,
+  "control_steps": 16036,
+  "mean_context_tokens_per_step": 182.6795959092043,
+  "mean_model_ms_per_step": 1.5973786371583516,
+  "mean_encode_ms_per_episode": 1.2582229502731934,
+  "mean_encode_tokens_per_episode": 165.62,
+  "z_dim": 64
+ }
+}

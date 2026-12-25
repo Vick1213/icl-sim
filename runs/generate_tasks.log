@@ -1,0 +1,35 @@
+basketball-v3              680 episodes       2s
+coffee-pull-v3             680 episodes      60s
+coffee-push-v3             680 episodes     137s
+pick-place-v3              680 episodes     153s
+pick-place-wall-v3         680 episodes     156s
+peg-insert-side-v3         680 episodes     158s
+soccer-v3                  680 episodes     178s
+stick-push-v3              680 episodes     180s
+push-v3                    680 episodes     197s
+push-wall-v3               680 episodes     199s
+push-back-v3               680 episodes     258s
+reach-v3                   680 episodes     274s
+reach-wall-v3              680 episodes     275s
+shelf-place-v3             680 episodes     278s
+sweep-v3                   680 episodes     280s
+box-close-v3                80 episodes     317s
+hand-insert-v3              80 episodes     323s
+{
+ "train": {
+  "episodes": 15000,
+  "tasks": 1530,
+  "envs": 45
+ },
+ "heldout_goal": {
+  "episodes": 1200,
+  "tasks": 300,
+  "envs": 15
+ },
+ "heldout_env": {
+  "episodes": 760,
+  "tasks": 43,
+  "envs": 5
+ }
+}
+done in 350s

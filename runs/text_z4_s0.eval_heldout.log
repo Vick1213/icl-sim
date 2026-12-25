@@ -1,0 +1,41 @@
+{'b': 600} eval episodes per condition; paraphrase set: heldout
+text done 61s
+text_wrong_goal done 109s
+demo done 131s
+example instructions: {
+ "text": [
+  "i want you to put the ball in the hoop , located at x -3.3 y 81.6 z 25.0",
+  "robot , put the ball in the hoop located at x -3.3 y 81.6 z 25.0 now",
+  "robot , put the ball in the hoop located at x -0.5 y 76.8 z 25.0 now"
+ ],
+ "text_wrong_goal": [
+  "i want you to put the ball in the hoop , located at x -0.5 y 76.8 z 25.0",
+  "robot , put the ball in the hoop located at x -0.5 y 76.8 z 25.0 now",
+  "robot , put the ball in the hoop located at x -3.5 y 78.3 z 25.0 now"
+ ]
+}
+
+tier            condition           succ     n   Wilson 95%
+heldout_goals   text               0.758   600   [0.723, 0.791]
+heldout_goals   text_wrong_goal    0.567   600   [0.527, 0.606]
+heldout_goals   demo               0.965   600   [0.947, 0.977]
+
+per-environment, tier b (heldout_goals): successes/episodes
+env                                        text  text_wrong_goal             demo
+basketball-v3                             38/40            32/40            40/40
+coffee-pull-v3                            40/40            25/40            40/40
+coffee-push-v3                            40/40            37/40            40/40
+peg-insert-side-v3                        11/40             6/40            40/40
+pick-place-v3                             26/40            12/40            40/40
+pick-place-wall-v3                        25/40            22/40            38/40
+push-back-v3                              30/40            18/40            29/40
+push-v3                                   20/40            11/40            40/40
+push-wall-v3                              19/40            20/40            40/40
+reach-v3                                  26/40             7/40            40/40
+reach-wall-v3                             27/40            14/40            40/40
+shelf-place-v3                            38/40            30/40            39/40
+soccer-v3                                 35/40            26/40            33/40
+stick-push-v3                             40/40            40/40            40/40
+sweep-v3                                  40/40            40/40            40/40
+
+total eval time 131s, rollouts 1800

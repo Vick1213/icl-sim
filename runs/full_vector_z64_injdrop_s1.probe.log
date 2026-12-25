@@ -1,0 +1,18 @@
+runs/full_vector_z64_injdrop_s1: z_dim 64 pool mean  train 600 test 600 episodes, alpha 1.0
+env                       pooled-fit  per-env-fit
+basketball-v3                  0.081        0.819
+coffee-pull-v3                 0.450        0.989
+coffee-push-v3                -0.855        0.987
+peg-insert-side-v3             0.474        0.951
+pick-place-v3                  0.622        0.988
+pick-place-wall-v3             0.730        0.931
+push-back-v3                  -0.086        0.944
+push-v3                        0.495        0.991
+push-wall-v3                   0.517        0.954
+reach-v3                       0.238        0.981
+reach-wall-v3                  0.810        0.972
+shelf-place-v3                 0.634        0.911
+soccer-v3                     -1.330        0.190
+stick-push-v3                 -8.838       -1.253
+sweep-v3                      -5.479        0.967
+OVERALL                        0.952        0.755  (pooled: one R^2 over all test episodes; per-env: mean of env R^2)

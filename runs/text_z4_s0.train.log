@@ -1,0 +1,28 @@
+encoded 15000 train episodes -> z (15000, 4) in 4s
+train tasks 1380 (14100 eps), val tasks 150 (900 eps)
+text encoder params 616196
+{"step": 250, "train_loss_ema": 0.10172178624193089, "val_loss": 0.05403799904717339, "val_loss_heldout_paraphrase": 0.21385385301378038} 8s
+{"step": 500, "train_loss_ema": 0.019189361782281106, "val_loss": 0.03390107896592882, "val_loss_heldout_paraphrase": 0.20867064581976996} 12s
+{"step": 750, "train_loss_ema": 0.009131636095195806, "val_loss": 0.01569888432820638, "val_loss_heldout_paraphrase": 0.17843558417426214} 15s
+{"step": 1000, "train_loss_ema": 0.006064528044053128, "val_loss": 0.008420549233754475, "val_loss_heldout_paraphrase": 0.16774166531032986} 19s
+{"step": 1250, "train_loss_ema": 0.004553599583899118, "val_loss": 0.0070583351453145345, "val_loss_heldout_paraphrase": 0.1326530032687717} 23s
+{"step": 1500, "train_loss_ema": 0.003780573815040002, "val_loss": 0.006057027445899116, "val_loss_heldout_paraphrase": 0.1303465822007921} 27s
+{"step": 1750, "train_loss_ema": 0.003281852242076158, "val_loss": 0.005989357365502252, "val_loss_heldout_paraphrase": 0.1115087381998698} 30s
+{"step": 2000, "train_loss_ema": 0.003085100335069178, "val_loss": 0.004502140151129828, "val_loss_heldout_paraphrase": 0.12034811655680339} 34s
+{"step": 2250, "train_loss_ema": 0.0027702445417629364, "val_loss": 0.004418583975897895, "val_loss_heldout_paraphrase": 0.10593224419487847} 38s
+{"step": 2500, "train_loss_ema": 0.0025778461937145374, "val_loss": 0.0035560389359792074, "val_loss_heldout_paraphrase": 0.10715516408284505} 42s
+{"step": 2750, "train_loss_ema": 0.002403772662246039, "val_loss": 0.0038391190105014376, "val_loss_heldout_paraphrase": 0.09675034417046441} 45s
+{"step": 3000, "train_loss_ema": 0.0022479565473268416, "val_loss": 0.0035270853837331135, "val_loss_heldout_paraphrase": 0.08878415849473742} 49s
+{"step": 3250, "train_loss_ema": 0.00215028805351633, "val_loss": 0.0029453032546573215, "val_loss_heldout_paraphrase": 0.09934473249647352} 53s
+{"step": 3500, "train_loss_ema": 0.002057421236048507, "val_loss": 0.0031826615333557127, "val_loss_heldout_paraphrase": 0.09500954098171659} 57s
+{"step": 3750, "train_loss_ema": 0.002017543779407638, "val_loss": 0.0029596261183420817, "val_loss_heldout_paraphrase": 0.09418760935465495} 60s
+{"step": 4000, "train_loss_ema": 0.0019311535359946917, "val_loss": 0.002952688667509291, "val_loss_heldout_paraphrase": 0.09568528493245443} 64s
+{"step": 4250, "train_loss_ema": 0.0018439817298630545, "val_loss": 0.0028412873215145533, "val_loss_heldout_paraphrase": 0.09059388902452258} 68s
+{"step": 4500, "train_loss_ema": 0.001754798517542831, "val_loss": 0.002719013426038954, "val_loss_heldout_paraphrase": 0.0893705071343316} 72s
+{"step": 4750, "train_loss_ema": 0.0017667552707592974, "val_loss": 0.002772515614827474, "val_loss_heldout_paraphrase": 0.0890487543741862} 75s
+{"step": 5000, "train_loss_ema": 0.0017012364496879326, "val_loss": 0.0027123457855648464, "val_loss_heldout_paraphrase": 0.08840017530653212} 79s
+{"step": 5250, "train_loss_ema": 0.0016620609850310636, "val_loss": 0.002861722707748413, "val_loss_heldout_paraphrase": 0.08616184234619141} 83s
+{"step": 5500, "train_loss_ema": 0.0016262506332043326, "val_loss": 0.0027004844612545436, "val_loss_heldout_paraphrase": 0.08659681955973307} 87s
+{"step": 5750, "train_loss_ema": 0.0016237464325377857, "val_loss": 0.002736654414070977, "val_loss_heldout_paraphrase": 0.08657642364501954} 90s
+{"step": 6000, "train_loss_ema": 0.0016227232875323085, "val_loss": 0.002617211871676975, "val_loss_heldout_paraphrase": 0.08640657636854383} 94s
+saved runs/text_z4_s0

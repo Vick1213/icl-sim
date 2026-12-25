@@ -1,0 +1,29 @@
+encoded 15000 train episodes -> z (15000, 16) in 4s
+train tasks 1380 (14100 eps), val tasks 150 (900 eps)
+text encoder params 617744
+{"step": 250, "train_loss_ema": 0.12163757891746199, "val_loss": 0.08289157443576389, "val_loss_heldout_paraphrase": 0.23968133714463977} 8s
+{"step": 500, "train_loss_ema": 0.03365306040071656, "val_loss": 0.04632634056939019, "val_loss_heldout_paraphrase": 0.20290672302246093} 12s
+{"step": 750, "train_loss_ema": 0.019203842354590234, "val_loss": 0.024900878270467122, "val_loss_heldout_paraphrase": 0.1310382080078125} 15s
+{"step": 1000, "train_loss_ema": 0.01575640911334241, "val_loss": 0.019946159256829157, "val_loss_heldout_paraphrase": 0.09433558570014106} 19s
+{"step": 1250, "train_loss_ema": 0.014564044007610182, "val_loss": 0.019533727433946397, "val_loss_heldout_paraphrase": 0.07808254665798611} 23s
+{"step": 1500, "train_loss_ema": 0.013255901074309028, "val_loss": 0.01842949178483751, "val_loss_heldout_paraphrase": 0.06615764617919923} 27s
+{"step": 1750, "train_loss_ema": 0.012603723741095177, "val_loss": 0.018330435752868652, "val_loss_heldout_paraphrase": 0.057932046254475913} 30s
+{"step": 2000, "train_loss_ema": 0.01263626691074822, "val_loss": 0.017128159205118815, "val_loss_heldout_paraphrase": 0.058649474249945745} 34s
+{"step": 2250, "train_loss_ema": 0.011831588592126154, "val_loss": 0.01693698565165202, "val_loss_heldout_paraphrase": 0.05161341137356228} 38s
+{"step": 2500, "train_loss_ema": 0.011560845775403426, "val_loss": 0.01650411605834961, "val_loss_heldout_paraphrase": 0.044896642896864146} 41s
+{"step": 2750, "train_loss_ema": 0.011014503230882012, "val_loss": 0.01626035902235243, "val_loss_heldout_paraphrase": 0.040662193298339845} 45s
+{"step": 3000, "train_loss_ema": 0.010570051817043177, "val_loss": 0.0164077181286282, "val_loss_heldout_paraphrase": 0.03942490895589193} 49s
+{"step": 3250, "train_loss_ema": 0.010404589655975094, "val_loss": 0.01617467615339491, "val_loss_heldout_paraphrase": 0.03842440499199761} 53s
+{"step": 3500, "train_loss_ema": 0.010366136076266236, "val_loss": 0.01657316419813368, "val_loss_heldout_paraphrase": 0.0392872068617079} 56s
+{"step": 3750, "train_loss_ema": 0.010558819853547065, "val_loss": 0.01597781499226888, "val_loss_heldout_paraphrase": 0.04116065873040093} 60s
+{"step": 4000, "train_loss_ema": 0.009834895665761751, "val_loss": 0.01570231702592638, "val_loss_heldout_paraphrase": 0.03888802634345161} 64s
+{"step": 4250, "train_loss_ema": 0.009609627981988021, "val_loss": 0.0154840087890625, "val_loss_heldout_paraphrase": 0.039558674494425454} 67s
+{"step": 4500, "train_loss_ema": 0.009423701684451615, "val_loss": 0.015515350765652127, "val_loss_heldout_paraphrase": 0.03857715712653266} 71s
+{"step": 4750, "train_loss_ema": 0.009773504252862369, "val_loss": 0.015171320703294543, "val_loss_heldout_paraphrase": 0.036966302659776476} 75s
+{"step": 5000, "train_loss_ema": 0.009453319827797116, "val_loss": 0.015223702324761284, "val_loss_heldout_paraphrase": 0.03624649047851562} 79s
+{"step": 5250, "train_loss_ema": 0.008792584569976, "val_loss": 0.015252383020189074, "val_loss_heldout_paraphrase": 0.03620506816440158} 82s
+{"step": 5500, "train_loss_ema": 0.008949791034066967, "val_loss": 0.015155785348680284, "val_loss_heldout_paraphrase": 0.03692264662848579} 86s
+{"step": 5750, "train_loss_ema": 0.009172676828756738, "val_loss": 0.015049218071831598, "val_loss_heldout_paraphrase": 0.03665951622856988} 90s
+{"step": 6000, "train_loss_ema": 0.009252516208554436, "val_loss": 0.015195038583543565, "val_loss_heldout_paraphrase": 0.035614314609103734} 94s
+saved runs/text_z16_s0
+uv run python scripts/train_text.py --ckpt runs/full_vector_z16_injdrop_s0     30.68s user 6.96s system 39% cpu 1:34.34 total

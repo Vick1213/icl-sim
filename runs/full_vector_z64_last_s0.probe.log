@@ -1,0 +1,3 @@
+usage: probe_vector.py [-h] --ckpt CKPT [--alpha ALPHA] [--out OUT]
+                       [--device DEVICE]
+probe_vector.py: error: the following arguments are required: --ckpt

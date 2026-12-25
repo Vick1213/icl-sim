@@ -1,0 +1,18 @@
+runs/pilot_vector_z64_drop: z_dim 64 pool mean  train 600 test 600 episodes, alpha 1.0
+env                       pooled-fit  per-env-fit
+basketball-v3                 -3.309        0.359
+coffee-pull-v3                 0.559        0.904
+coffee-push-v3                -2.068        0.745
+peg-insert-side-v3            -0.227        0.853
+pick-place-v3                  0.245        0.804
+pick-place-wall-v3            -0.172        0.807
+push-back-v3                  -1.049        0.509
+push-v3                       -1.817        0.741
+push-wall-v3                  -2.606        0.704
+reach-v3                       0.500        0.912
+reach-wall-v3                  0.391        0.932
+shelf-place-v3                -2.157        0.821
+soccer-v3                     -2.873        0.094
+stick-push-v3                -15.635       -0.603
+sweep-v3                     -15.849        0.969
+OVERALL                        0.892        0.637  (pooled: one R^2 over all test episodes; per-env: mean of env R^2)

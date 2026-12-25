@@ -1,0 +1,36 @@
+{
+ "regime": "vector",
+ "seed": 0,
+ "steps": 2200,
+ "out": "runs/pilot_vector_z64_inj",
+ "batch": 16,
+ "L": 384,
+ "aux": "none",
+ "aux_weight": 1.0,
+ "z_dim": 64,
+ "pool": "mean",
+ "z_inject": "all",
+ "act_drop": 0.0,
+ "device": "mps",
+ "opt": {
+  "lr": 0.0003,
+  "betas": [
+   0.9,
+   0.95
+  ],
+  "weight_decay": 0.01,
+  "warmup": 100,
+  "min_lr_frac": 0.1,
+  "clip": 1.0
+ },
+ "n_params": 4947460,
+ "n_params_encoder": 1869376,
+ "n_params_zproj": 16640,
+ "n_params_aux": 0,
+ "n_episodes": 15000,
+ "n_tasks": 1530,
+ "train_seconds": 350.5055983066559,
+ "n_cycled_packed": 0,
+ "n_vec_cycled": 7418,
+ "n_vec_demo_in_seq": 0
+}
